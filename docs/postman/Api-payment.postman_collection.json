@@ -1,0 +1,1803 @@
+{
+  "info": {
+    "_postman_id": "e2bb6209-35ee-4c94-ae32-a0626f25aa88",
+    "name": "Api-payment",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "49271540",
+    "_collection_link": "https://go.postman.co/collection/49271540-e2bb6209-35ee-4c94-ae32-a0626f25aa88?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "Register",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "name",
+                  "value": "eslam",
+                  "type": "text",
+                  "uuid": "11e90d9a-0a85-494e-b769-9ab350a3c88f"
+                },
+                {
+                  "key": "email",
+                  "value": "eslam@mail.com",
+                  "type": "text",
+                  "uuid": "746a75e3-d6ec-4e94-9de4-df420c82ae65"
+                },
+                {
+                  "key": "phone",
+                  "value": "01031304544",
+                  "type": "text",
+                  "uuid": "d107c580-9cd9-4961-a33d-aa65400f404d",
+                  "disabled": true
+                },
+                {
+                  "key": "password",
+                  "value": "12345678",
+                  "type": "text",
+                  "uuid": "9bd9c526-b794-466d-ad47-be52f1eb40a5"
+                },
+                {
+                  "key": "password_confirmation",
+                  "value": "12345678",
+                  "type": "text",
+                  "uuid": "b8bee3c3-ac6f-4a8d-b827-0c627e00ace2"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{local}}auth/register",
+              "host": [
+                "{{local}}auth"
+              ],
+              "path": [
+                "register"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Login",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "name",
+                  "value": "eslam",
+                  "type": "text",
+                  "uuid": "11e90d9a-0a85-494e-b769-9ab350a3c88f",
+                  "disabled": true
+                },
+                {
+                  "key": "email",
+                  "value": "eslam@mail.com",
+                  "type": "text",
+                  "uuid": "746a75e3-d6ec-4e94-9de4-df420c82ae65"
+                },
+                {
+                  "key": "password",
+                  "value": "12345678",
+                  "type": "text",
+                  "uuid": "9bd9c526-b794-466d-ad47-be52f1eb40a5"
+                },
+                {
+                  "key": "password_confirmation",
+                  "value": "12345678",
+                  "type": "text",
+                  "uuid": "b8bee3c3-ac6f-4a8d-b827-0c627e00ace2"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{local}}auth/login",
+              "host": [
+                "{{local}}auth"
+              ],
+              "path": [
+                "login"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Login",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "name",
+                      "value": "eslam",
+                      "type": "text",
+                      "uuid": "11e90d9a-0a85-494e-b769-9ab350a3c88f",
+                      "disabled": true
+                    },
+                    {
+                      "key": "email",
+                      "value": "eslam@mail.com",
+                      "type": "text",
+                      "uuid": "746a75e3-d6ec-4e94-9de4-df420c82ae65"
+                    },
+                    {
+                      "key": "password",
+                      "value": "12345678",
+                      "type": "text",
+                      "uuid": "9bd9c526-b794-466d-ad47-be52f1eb40a5"
+                    },
+                    {
+                      "key": "password_confirmation",
+                      "value": "12345678",
+                      "type": "text",
+                      "uuid": "b8bee3c3-ac6f-4a8d-b827-0c627e00ace2"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "{{local}}auth/login",
+                  "host": [
+                    "{{local}}auth"
+                  ],
+                  "path": [
+                    "login"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Host",
+                  "value": "127.0.0.1:8000"
+                },
+                {
+                  "key": "Connection",
+                  "value": "close"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.2.12"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Date",
+                  "value": "Mon, 29 Jun 2026 13:24:57 GMT"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Encoding",
+                  "value": "gzip"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept-Encoding"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Login successful.\",\n    \"data\": {\n        \"user\": {\n            \"id\": 1,\n            \"name\": \"eslam\",\n            \"email\": \"eslam@mail.com\"\n        },\n        \"access_token\": \"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vMTI3LjAuMC4xOjgwMDAvYXBpL2F1dGgvbG9naW4iLCJpYXQiOjE3ODI3Mzk0OTcsImV4cCI6MTc4Mjc0MzA5NywibmJmIjoxNzgyNzM5NDk3LCJqdGkiOiJTVncwbENjbG9XcFhKc2sxIiwic3ViIjoiMSIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.DkeaWSFJy1hFvHRAvmpla3x-jSbdJ0E3kswB_r_S12I\",\n        \"token_type\": \"Bearer\",\n        \"expires_in\": 3600\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Me",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"items\":[\r\n        {\r\n            \"product_name\":\"iPhone 15\",\r\n            \"quantity\":2,\r\n            \"unit_price\":1200\r\n        },\r\n        {\r\n            \"product_name\":\"AirPods\",\r\n            \"quantity\":1,\r\n            \"unit_price\":300\r\n        }\r\n    ]\r\n}"
+            },
+            "url": {
+              "raw": "{{local}}auth/me",
+              "host": [
+                "{{local}}auth"
+              ],
+              "path": [
+                "me"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Me",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"items\":[\r\n        {\r\n            \"product_name\":\"iPhone 15\",\r\n            \"quantity\":2,\r\n            \"unit_price\":1200\r\n        },\r\n        {\r\n            \"product_name\":\"AirPods\",\r\n            \"quantity\":1,\r\n            \"unit_price\":300\r\n        }\r\n    ]\r\n}"
+                },
+                "url": {
+                  "raw": "{{local}}auth/me",
+                  "host": [
+                    "{{local}}auth"
+                  ],
+                  "path": [
+                    "me"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Host",
+                  "value": "127.0.0.1:8000"
+                },
+                {
+                  "key": "Connection",
+                  "value": "close"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.2.12"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Date",
+                  "value": "Mon, 29 Jun 2026 13:32:43 GMT"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Encoding",
+                  "value": "gzip"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept-Encoding"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Authenticated user fetched successfully.\",\n    \"data\": {\n        \"id\": 1,\n        \"name\": \"eslam\",\n        \"email\": \"eslam@mail.com\"\n    }\n}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Order",
+      "item": [
+        {
+          "name": "Create",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"items\":[\r\n        {\r\n            \"product_name\":\"iPhone 15\",\r\n            \"quantity\":2,\r\n            \"unit_price\":1200\r\n        },\r\n        {\r\n            \"product_name\":\"AirPods\",\r\n            \"quantity\":1,\r\n            \"unit_price\":300\r\n        }\r\n    ]    \r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{local}}orders/",
+              "host": [
+                "{{local}}orders"
+              ],
+              "path": [
+                ""
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Create",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"items\":[\r\n        {\r\n            \"product_name\":\"iPhone 15\",\r\n            \"quantity\":2,\r\n            \"unit_price\":1200\r\n        },\r\n        {\r\n            \"product_name\":\"AirPods\",\r\n            \"quantity\":1,\r\n            \"unit_price\":300\r\n        }\r\n    ]    \r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{local}}orders/",
+                  "host": [
+                    "{{local}}orders"
+                  ],
+                  "path": [
+                    ""
+                  ]
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Host",
+                  "value": "127.0.0.1:8000"
+                },
+                {
+                  "key": "Connection",
+                  "value": "close"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.2.12"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Date",
+                  "value": "Mon, 29 Jun 2026 13:34:50 GMT"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Encoding",
+                  "value": "gzip"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept-Encoding"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Order created successfully.\",\n    \"data\": {\n        \"id\": 9,\n        \"status\": \"pending\",\n        \"total\": \"2700.00\",\n        \"created_at\": \"2026-06-29T13:34:50.000000Z\",\n        \"items\": [\n            {\n                \"id\": 37,\n                \"product_name\": \"iPhone 15\",\n                \"quantity\": 2,\n                \"unit_price\": \"1200.00\",\n                \"subtotal\": \"2400.00\"\n            },\n            {\n                \"id\": 38,\n                \"product_name\": \"AirPods\",\n                \"quantity\": 1,\n                \"unit_price\": \"300.00\",\n                \"subtotal\": \"300.00\"\n            }\n        ]\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Get",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{local}}orders/5",
+              "host": [
+                "{{local}}orders"
+              ],
+              "path": [
+                "5"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Get",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "{{local}}orders/5",
+                  "host": [
+                    "{{local}}orders"
+                  ],
+                  "path": [
+                    "5"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Host",
+                  "value": "127.0.0.1:8000"
+                },
+                {
+                  "key": "Connection",
+                  "value": "close"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.2.12"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Date",
+                  "value": "Mon, 29 Jun 2026 13:34:42 GMT"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Encoding",
+                  "value": "gzip"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept-Encoding"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Order retrieved successfully.\",\n    \"data\": {\n        \"id\": 5,\n        \"status\": \"pending\",\n        \"total\": \"2700.00\",\n        \"created_at\": \"2026-06-29T12:26:28.000000Z\",\n        \"items\": [\n            {\n                \"id\": 35,\n                \"product_name\": \"iPhone 16 Pro\",\n                \"quantity\": 2,\n                \"unit_price\": \"1200.00\",\n                \"subtotal\": \"2400.00\"\n            },\n            {\n                \"id\": 36,\n                \"product_name\": \"AirPods Pro\",\n                \"quantity\": 1,\n                \"unit_price\": \"300.00\",\n                \"subtotal\": \"300.00\"\n            }\n        ]\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "All",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{local}}orders",
+              "host": [
+                "{{local}}orders"
+              ],
+              "query": [
+                {
+                  "key": "per_page",
+                  "value": "10",
+                  "disabled": true
+                },
+                {
+                  "key": "status",
+                  "value": "confirmed",
+                  "description": "pending,confirmed,,cancelled",
+                  "type": "text",
+                  "disabled": true
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "All",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": []
+                },
+                "url": {
+                  "raw": "{{local}}orders",
+                  "host": [
+                    "{{local}}orders"
+                  ],
+                  "query": [
+                    {
+                      "key": "per_page",
+                      "value": "10",
+                      "disabled": true
+                    },
+                    {
+                      "key": "status",
+                      "value": "confirmed",
+                      "description": "pending,confirmed,,cancelled",
+                      "type": "text",
+                      "disabled": true
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Host",
+                  "value": "127.0.0.1:8000"
+                },
+                {
+                  "key": "Connection",
+                  "value": "close"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.2.12"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Date",
+                  "value": "Mon, 29 Jun 2026 13:35:10 GMT"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Encoding",
+                  "value": "gzip"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept-Encoding"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Order retrieved successfully.\",\n    \"data\": [\n        {\n            \"id\": 9,\n            \"status\": \"pending\",\n            \"total\": \"2700.00\",\n            \"created_at\": \"2026-06-29T13:34:50.000000Z\"\n        },\n        {\n            \"id\": 5,\n            \"status\": \"pending\",\n            \"total\": \"2700.00\",\n            \"created_at\": \"2026-06-29T12:26:28.000000Z\"\n        },\n        {\n            \"id\": 4,\n            \"status\": \"pending\",\n            \"total\": \"2700.00\",\n            \"created_at\": \"2026-06-29T12:25:21.000000Z\"\n        },\n        {\n            \"id\": 3,\n            \"status\": \"confirmed\",\n            \"total\": \"2700.00\",\n            \"created_at\": \"2026-06-29T11:49:33.000000Z\"\n        },\n        {\n            \"id\": 1,\n            \"status\": \"pending\",\n            \"total\": \"2700.00\",\n            \"created_at\": \"2026-06-28T14:05:04.000000Z\"\n        }\n    ],\n    \"meta\": {\n        \"current_page\": 1,\n        \"last_page\": 1,\n        \"per_page\": 15,\n        \"total\": 5\n    },\n    \"links\": {\n        \"first\": \"http://127.0.0.1:8000/api/orders?page=1\",\n        \"last\": \"http://127.0.0.1:8000/api/orders?page=1\",\n        \"prev\": null,\n        \"next\": null\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Update",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "applications/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"status\": \"confirmed\",\r\n    \"items\": [\r\n        {\r\n            \"product_name\": \"iPhone 16 Pro\",\r\n            \"quantity\": 2,\r\n            \"unit_price\": 1200\r\n        },\r\n        {\r\n            \"product_name\": \"AirPods Pro\",\r\n            \"quantity\": 1,\r\n            \"unit_price\": 300\r\n        }\r\n    ]\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{local}}orders/10",
+              "host": [
+                "{{local}}orders"
+              ],
+              "path": [
+                "10"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "cancelled",
+              "originalRequest": {
+                "method": "PUT",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "applications/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"status\": \"cancelled\",\r\n    \"items\": [\r\n        {\r\n            \"product_name\": \"iPhone 16 Pro\",\r\n            \"quantity\": 2,\r\n            \"unit_price\": 1200\r\n        },\r\n        {\r\n            \"product_name\": \"AirPods Pro\",\r\n            \"quantity\": 1,\r\n            \"unit_price\": 300\r\n        }\r\n    ]\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{local}}orders/5",
+                  "host": [
+                    "{{local}}orders"
+                  ],
+                  "path": [
+                    "5"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Host",
+                  "value": "127.0.0.1:8000"
+                },
+                {
+                  "key": "Connection",
+                  "value": "close"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.2.12"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Date",
+                  "value": "Mon, 29 Jun 2026 13:33:37 GMT"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Encoding",
+                  "value": "gzip"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept-Encoding"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Order updated successfully.\",\n    \"data\": {\n        \"id\": 5,\n        \"status\": \"cancelled\",\n        \"total\": \"2700.00\",\n        \"created_at\": \"2026-06-29T12:26:28.000000Z\",\n        \"items\": [\n            {\n                \"id\": 31,\n                \"product_name\": \"iPhone 16 Pro\",\n                \"quantity\": 2,\n                \"unit_price\": \"1200.00\",\n                \"subtotal\": \"2400.00\"\n            },\n            {\n                \"id\": 32,\n                \"product_name\": \"AirPods Pro\",\n                \"quantity\": 1,\n                \"unit_price\": \"300.00\",\n                \"subtotal\": \"300.00\"\n            }\n        ]\n    }\n}"
+            },
+            {
+              "name": "confirmed",
+              "originalRequest": {
+                "method": "PUT",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "applications/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"status\": \"confirmed\",\r\n    \"items\": [\r\n        {\r\n            \"product_name\": \"iPhone 16 Pro\",\r\n            \"quantity\": 2,\r\n            \"unit_price\": 1200\r\n        },\r\n        {\r\n            \"product_name\": \"AirPods Pro\",\r\n            \"quantity\": 1,\r\n            \"unit_price\": 300\r\n        }\r\n    ]\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{local}}orders/5",
+                  "host": [
+                    "{{local}}orders"
+                  ],
+                  "path": [
+                    "5"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Host",
+                  "value": "127.0.0.1:8000"
+                },
+                {
+                  "key": "Connection",
+                  "value": "close"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.2.12"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Date",
+                  "value": "Mon, 29 Jun 2026 13:34:01 GMT"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Encoding",
+                  "value": "gzip"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept-Encoding"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Order updated successfully.\",\n    \"data\": {\n        \"id\": 5,\n        \"status\": \"confirmed\",\n        \"total\": \"2700.00\",\n        \"created_at\": \"2026-06-29T12:26:28.000000Z\",\n        \"items\": [\n            {\n                \"id\": 33,\n                \"product_name\": \"iPhone 16 Pro\",\n                \"quantity\": 2,\n                \"unit_price\": \"1200.00\",\n                \"subtotal\": \"2400.00\"\n            },\n            {\n                \"id\": 34,\n                \"product_name\": \"AirPods Pro\",\n                \"quantity\": 1,\n                \"unit_price\": \"300.00\",\n                \"subtotal\": \"300.00\"\n            }\n        ]\n    }\n}"
+            },
+            {
+              "name": "pending",
+              "originalRequest": {
+                "method": "PUT",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "applications/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"status\": \"pending\",\r\n    \"items\": [\r\n        {\r\n            \"product_name\": \"iPhone 16 Pro\",\r\n            \"quantity\": 2,\r\n            \"unit_price\": 1200\r\n        },\r\n        {\r\n            \"product_name\": \"AirPods Pro\",\r\n            \"quantity\": 1,\r\n            \"unit_price\": 300\r\n        }\r\n    ]\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{local}}orders/5",
+                  "host": [
+                    "{{local}}orders"
+                  ],
+                  "path": [
+                    "5"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Host",
+                  "value": "127.0.0.1:8000"
+                },
+                {
+                  "key": "Connection",
+                  "value": "close"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.2.12"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Date",
+                  "value": "Mon, 29 Jun 2026 13:34:19 GMT"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Encoding",
+                  "value": "gzip"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept-Encoding"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Order updated successfully.\",\n    \"data\": {\n        \"id\": 5,\n        \"status\": \"pending\",\n        \"total\": \"2700.00\",\n        \"created_at\": \"2026-06-29T12:26:28.000000Z\",\n        \"items\": [\n            {\n                \"id\": 35,\n                \"product_name\": \"iPhone 16 Pro\",\n                \"quantity\": 2,\n                \"unit_price\": \"1200.00\",\n                \"subtotal\": \"2400.00\"\n            },\n            {\n                \"id\": 36,\n                \"product_name\": \"AirPods Pro\",\n                \"quantity\": 1,\n                \"unit_price\": \"300.00\",\n                \"subtotal\": \"300.00\"\n            }\n        ]\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Delete",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "applications/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"status\": \"confirmed\",\r\n    \"items\": [\r\n        {\r\n            \"product_name\": \"iPhone 16 Pro\",\r\n            \"quantity\": 2,\r\n            \"unit_price\": 1200\r\n        },\r\n        {\r\n            \"product_name\": \"AirPods Pro\",\r\n            \"quantity\": 1,\r\n            \"unit_price\": 300\r\n        }\r\n    ]\r\n}"
+            },
+            "url": {
+              "raw": "{{local}}orders/1",
+              "host": [
+                "{{local}}orders"
+              ],
+              "path": [
+                "1"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "logic",
+              "originalRequest": {
+                "method": "DELETE",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "applications/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"status\": \"confirmed\",\r\n    \"items\": [\r\n        {\r\n            \"product_name\": \"iPhone 16 Pro\",\r\n            \"quantity\": 2,\r\n            \"unit_price\": 1200\r\n        },\r\n        {\r\n            \"product_name\": \"AirPods Pro\",\r\n            \"quantity\": 1,\r\n            \"unit_price\": 300\r\n        }\r\n    ]\r\n}"
+                },
+                "url": {
+                  "raw": "{{local}}orders/3",
+                  "host": [
+                    "{{local}}orders"
+                  ],
+                  "path": [
+                    "3"
+                  ]
+                }
+              },
+              "status": "Conflict",
+              "code": 409,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Host",
+                  "value": "127.0.0.1:8000"
+                },
+                {
+                  "key": "Connection",
+                  "value": "close"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.2.12"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Date",
+                  "value": "Mon, 29 Jun 2026 13:21:10 GMT"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Encoding",
+                  "value": "gzip"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept-Encoding"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": false,\n    \"message\": \"Cannot delete an order with associated payments.\"\n}"
+            },
+            {
+              "name": "not found",
+              "originalRequest": {
+                "method": "DELETE",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "applications/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"status\": \"confirmed\",\r\n    \"items\": [\r\n        {\r\n            \"product_name\": \"iPhone 16 Pro\",\r\n            \"quantity\": 2,\r\n            \"unit_price\": 1200\r\n        },\r\n        {\r\n            \"product_name\": \"AirPods Pro\",\r\n            \"quantity\": 1,\r\n            \"unit_price\": 300\r\n        }\r\n    ]\r\n}"
+                },
+                "url": {
+                  "raw": "{{local}}orders/2",
+                  "host": [
+                    "{{local}}orders"
+                  ],
+                  "path": [
+                    "2"
+                  ]
+                }
+              },
+              "status": "Not Found",
+              "code": 404,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Host",
+                  "value": "127.0.0.1:8000"
+                },
+                {
+                  "key": "Connection",
+                  "value": "close"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.2.12"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Date",
+                  "value": "Mon, 29 Jun 2026 13:35:27 GMT"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Encoding",
+                  "value": "gzip"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept-Encoding"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": false,\n    \"message\": \"Resource not found.\"\n}"
+            },
+            {
+              "name": "Order deleted",
+              "originalRequest": {
+                "method": "DELETE",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "applications/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"status\": \"confirmed\",\r\n    \"items\": [\r\n        {\r\n            \"product_name\": \"iPhone 16 Pro\",\r\n            \"quantity\": 2,\r\n            \"unit_price\": 1200\r\n        },\r\n        {\r\n            \"product_name\": \"AirPods Pro\",\r\n            \"quantity\": 1,\r\n            \"unit_price\": 300\r\n        }\r\n    ]\r\n}"
+                },
+                "url": {
+                  "raw": "{{local}}orders/1",
+                  "host": [
+                    "{{local}}orders"
+                  ],
+                  "path": [
+                    "1"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Host",
+                  "value": "127.0.0.1:8000"
+                },
+                {
+                  "key": "Connection",
+                  "value": "close"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.2.12"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Date",
+                  "value": "Mon, 29 Jun 2026 13:35:50 GMT"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Encoding",
+                  "value": "gzip"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept-Encoding"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Order deleted successfully.\",\n    \"data\": []\n}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Payment",
+      "item": [
+        {
+          "name": "Create",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "app;ication/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "order_id",
+                  "value": "10",
+                  "type": "text",
+                  "uuid": "e3a0b5db-55ff-450c-b038-7971db60c930"
+                },
+                {
+                  "key": "payment_method",
+                  "value": "stripe",
+                  "description": "credit_card,paypal,stripe",
+                  "type": "text",
+                  "uuid": "4644ad8b-9ab8-409c-b1c7-4f8d2069b4be"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{local}}payments/",
+              "host": [
+                "{{local}}payments"
+              ],
+              "path": [
+                ""
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "logic",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "app;ication/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "order_id",
+                      "value": "5",
+                      "type": "text",
+                      "uuid": "e3a0b5db-55ff-450c-b038-7971db60c930"
+                    },
+                    {
+                      "key": "payment_method",
+                      "value": "credit_card",
+                      "description": "credit_card,paypal",
+                      "type": "text",
+                      "uuid": "4644ad8b-9ab8-409c-b1c7-4f8d2069b4be"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "{{local}}payments/",
+                  "host": [
+                    "{{local}}payments"
+                  ],
+                  "path": [
+                    ""
+                  ]
+                }
+              },
+              "status": "Unprocessable Content",
+              "code": 422,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Host",
+                  "value": "127.0.0.1:8000"
+                },
+                {
+                  "key": "Connection",
+                  "value": "close"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.2.12"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Date",
+                  "value": "Mon, 29 Jun 2026 13:21:21 GMT"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Encoding",
+                  "value": "gzip"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept-Encoding"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": false,\n    \"message\": \"Payments can only be processed for confirmed orders.\"\n}"
+            },
+            {
+              "name": "Create credit_card",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "app;ication/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "order_id",
+                      "value": "3",
+                      "type": "text",
+                      "uuid": "e3a0b5db-55ff-450c-b038-7971db60c930"
+                    },
+                    {
+                      "key": "payment_method",
+                      "value": "credit_card",
+                      "description": "credit_card,paypal",
+                      "type": "text",
+                      "uuid": "4644ad8b-9ab8-409c-b1c7-4f8d2069b4be"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "{{local}}payments/",
+                  "host": [
+                    "{{local}}payments"
+                  ],
+                  "path": [
+                    ""
+                  ]
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Host",
+                  "value": "127.0.0.1:8000"
+                },
+                {
+                  "key": "Connection",
+                  "value": "close"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.2.12"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Date",
+                  "value": "Mon, 29 Jun 2026 13:24:22 GMT"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Encoding",
+                  "value": "gzip"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept-Encoding"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Payment processed successfully.\",\n    \"data\": {\n        \"payment_id\": 4,\n        \"order\": {\n            \"id\": 3,\n            \"status\": \"confirmed\",\n            \"total\": \"2700.00\"\n        },\n        \"payment_method\": \"credit_card\",\n        \"status\": \"successful\",\n        \"amount\": \"2700.00\",\n        \"transaction_id\": \"2e7d4484-eaa4-4db9-813f-ed551cb25a73\",\n        \"gateway_response\": {\n            \"gateway\": \"credit_card\",\n            \"message\": \"Payment processed successfully.\"\n        },\n        \"paid_at\": \"2026-06-29T13:24:22.000000Z\",\n        \"created_at\": \"2026-06-29T13:24:22.000000Z\"\n    }\n}"
+            },
+            {
+              "name": "Create paypal",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "app;ication/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "order_id",
+                      "value": "3",
+                      "type": "text",
+                      "uuid": "e3a0b5db-55ff-450c-b038-7971db60c930"
+                    },
+                    {
+                      "key": "payment_method",
+                      "value": "paypal",
+                      "description": "credit_card,paypal",
+                      "type": "text",
+                      "uuid": "4644ad8b-9ab8-409c-b1c7-4f8d2069b4be"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "{{local}}payments/",
+                  "host": [
+                    "{{local}}payments"
+                  ],
+                  "path": [
+                    ""
+                  ]
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Host",
+                  "value": "127.0.0.1:8000"
+                },
+                {
+                  "key": "Connection",
+                  "value": "close"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.2.12"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Date",
+                  "value": "Mon, 29 Jun 2026 13:29:57 GMT"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Encoding",
+                  "value": "gzip"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept-Encoding"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Payment processed successfully.\",\n    \"data\": {\n        \"payment_id\": 5,\n        \"order\": {\n            \"id\": 3,\n            \"status\": \"confirmed\",\n            \"total\": \"2700.00\"\n        },\n        \"payment_method\": \"paypal\",\n        \"status\": \"successful\",\n        \"amount\": \"2700.00\",\n        \"transaction_id\": \"f0f2e206-3ff4-493e-b5bf-560839c0238f\",\n        \"gateway_response\": {\n            \"gateway\": \"paypal\",\n            \"message\": \"Paypal payment processed successfully.\"\n        },\n        \"paid_at\": \"2026-06-29T13:29:57.000000Z\",\n        \"created_at\": \"2026-06-29T13:29:57.000000Z\"\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "ِAll",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "app;ication/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "order_id",
+                  "value": "5",
+                  "type": "text",
+                  "uuid": "e3a0b5db-55ff-450c-b038-7971db60c930"
+                },
+                {
+                  "key": "payment_method",
+                  "value": "credit_card",
+                  "description": "credit_card,paypal",
+                  "type": "text",
+                  "uuid": "4644ad8b-9ab8-409c-b1c7-4f8d2069b4be"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{local}}payments/?per_page=10",
+              "host": [
+                "{{local}}payments"
+              ],
+              "path": [
+                ""
+              ],
+              "query": [
+                {
+                  "key": "per_page",
+                  "value": "10"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "ِAll",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "app;ication/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "order_id",
+                      "value": "5",
+                      "type": "text",
+                      "uuid": "e3a0b5db-55ff-450c-b038-7971db60c930"
+                    },
+                    {
+                      "key": "payment_method",
+                      "value": "credit_card",
+                      "description": "credit_card,paypal",
+                      "type": "text",
+                      "uuid": "4644ad8b-9ab8-409c-b1c7-4f8d2069b4be"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "{{local}}payments/?per_page=10",
+                  "host": [
+                    "{{local}}payments"
+                  ],
+                  "path": [
+                    ""
+                  ],
+                  "query": [
+                    {
+                      "key": "per_page",
+                      "value": "10"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Host",
+                  "value": "127.0.0.1:8000"
+                },
+                {
+                  "key": "Connection",
+                  "value": "close"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.2.12"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Date",
+                  "value": "Mon, 29 Jun 2026 13:38:42 GMT"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Encoding",
+                  "value": "gzip"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept-Encoding"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Payment retrieved successfully.\",\n    \"data\": [\n        {\n            \"payment_id\": 5,\n            \"order\": {\n                \"id\": 3,\n                \"status\": \"confirmed\",\n                \"total\": \"2700.00\"\n            },\n            \"payment_method\": \"paypal\",\n            \"status\": \"successful\",\n            \"amount\": \"2700.00\",\n            \"transaction_id\": \"f0f2e206-3ff4-493e-b5bf-560839c0238f\",\n            \"gateway_response\": {\n                \"gateway\": \"paypal\",\n                \"message\": \"Paypal payment processed successfully.\"\n            },\n            \"paid_at\": \"2026-06-29T13:29:57.000000Z\",\n            \"created_at\": \"2026-06-29T13:29:57.000000Z\"\n        },\n        {\n            \"payment_id\": 4,\n            \"order\": {\n                \"id\": 3,\n                \"status\": \"confirmed\",\n                \"total\": \"2700.00\"\n            },\n            \"payment_method\": \"credit_card\",\n            \"status\": \"successful\",\n            \"amount\": \"2700.00\",\n            \"transaction_id\": \"2e7d4484-eaa4-4db9-813f-ed551cb25a73\",\n            \"gateway_response\": {\n                \"gateway\": \"credit_card\",\n                \"message\": \"Payment processed successfully.\"\n            },\n            \"paid_at\": \"2026-06-29T13:24:22.000000Z\",\n            \"created_at\": \"2026-06-29T13:24:22.000000Z\"\n        },\n        {\n            \"payment_id\": 3,\n            \"order\": {\n                \"id\": 3,\n                \"status\": \"confirmed\",\n                \"total\": \"2700.00\"\n            },\n            \"payment_method\": \"credit_card\",\n            \"status\": \"successful\",\n            \"amount\": \"2700.00\",\n            \"transaction_id\": \"6255c63f-ffad-44e7-a9be-63c8d6c9ecc2\",\n            \"gateway_response\": {\n                \"gateway\": \"credit_card\",\n                \"message\": \"Payment processed successfully.\"\n            },\n            \"paid_at\": \"2026-06-29T11:58:31.000000Z\",\n            \"created_at\": \"2026-06-29T11:58:31.000000Z\"\n        },\n        {\n            \"payment_id\": 2,\n            \"order\": {\n                \"id\": 3,\n                \"status\": \"confirmed\",\n                \"total\": \"2700.00\"\n            },\n            \"payment_method\": \"paypal\",\n            \"status\": \"successful\",\n            \"amount\": \"2700.00\",\n            \"transaction_id\": \"6b10c0d4-dba4-4a9c-9577-43e9152bdd05\",\n            \"gateway_response\": {\n                \"gateway\": \"paypal\",\n                \"message\": \"Paypal payment processed successfully.\"\n            },\n            \"paid_at\": \"2026-06-29T11:55:01.000000Z\",\n            \"created_at\": \"2026-06-29T11:55:01.000000Z\"\n        },\n        {\n            \"payment_id\": 1,\n            \"order\": {\n                \"id\": 3,\n                \"status\": \"confirmed\",\n                \"total\": \"2700.00\"\n            },\n            \"payment_method\": \"credit_card\",\n            \"status\": \"successful\",\n            \"amount\": \"2700.00\",\n            \"transaction_id\": \"9eeb17c6-3ed3-460c-a50b-b8000e6477b6\",\n            \"gateway_response\": {\n                \"gateway\": \"credit_card\",\n                \"message\": \"Payment processed successfully.\"\n            },\n            \"paid_at\": \"2026-06-29T11:49:53.000000Z\",\n            \"created_at\": \"2026-06-29T11:49:53.000000Z\"\n        }\n    ],\n    \"meta\": {\n        \"current_page\": 1,\n        \"last_page\": 1,\n        \"per_page\": 10,\n        \"total\": 5\n    },\n    \"links\": {\n        \"first\": \"http://127.0.0.1:8000/api/payments?page=1\",\n        \"last\": \"http://127.0.0.1:8000/api/payments?page=1\",\n        \"prev\": null,\n        \"next\": null\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Order Payments",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "applications/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"status\": \"confirmed\",\r\n    \"items\": [\r\n        {\r\n            \"product_name\": \"iPhone 16 Pro\",\r\n            \"quantity\": 2,\r\n            \"unit_price\": 1200\r\n        },\r\n        {\r\n            \"product_name\": \"AirPods Pro\",\r\n            \"quantity\": 1,\r\n            \"unit_price\": 300\r\n        }\r\n    ]\r\n}"
+            },
+            "url": {
+              "raw": "{{local}}orders/3/payments?per_page=10",
+              "host": [
+                "{{local}}orders"
+              ],
+              "path": [
+                "3",
+                "payments"
+              ],
+              "query": [
+                {
+                  "key": "per_page",
+                  "value": "10"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Order Payments",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "applications/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"status\": \"confirmed\",\r\n    \"items\": [\r\n        {\r\n            \"product_name\": \"iPhone 16 Pro\",\r\n            \"quantity\": 2,\r\n            \"unit_price\": 1200\r\n        },\r\n        {\r\n            \"product_name\": \"AirPods Pro\",\r\n            \"quantity\": 1,\r\n            \"unit_price\": 300\r\n        }\r\n    ]\r\n}"
+                },
+                "url": {
+                  "raw": "{{local}}orders/5/payments?per_page=10",
+                  "host": [
+                    "{{local}}orders"
+                  ],
+                  "path": [
+                    "5",
+                    "payments"
+                  ],
+                  "query": [
+                    {
+                      "key": "per_page",
+                      "value": "10"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "",
+              "header": [
+                {
+                  "key": "Host",
+                  "value": "127.0.0.1:8000"
+                },
+                {
+                  "key": "Connection",
+                  "value": "close"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.2.12"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Date",
+                  "value": "Mon, 29 Jun 2026 13:37:02 GMT"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Encoding",
+                  "value": "gzip"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept-Encoding"
+                }
+              ],
+              "cookie": [
+                {
+                  "expires": "Invalid Date",
+                  "domain": "",
+                  "path": ""
+                }
+              ],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Success\",\n    \"data\": [],\n    \"meta\": {\n        \"current_page\": 1,\n        \"last_page\": 1,\n        \"per_page\": 10,\n        \"total\": 0\n    },\n    \"links\": {\n        \"first\": \"http://127.0.0.1:8000/api/orders/5/payments?page=1\",\n        \"last\": \"http://127.0.0.1:8000/api/orders/5/payments?page=1\",\n        \"prev\": null,\n        \"next\": null\n    }\n}"
+            },
+            {
+              "name": "Order Payments with Date",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "applications/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"status\": \"confirmed\",\r\n    \"items\": [\r\n        {\r\n            \"product_name\": \"iPhone 16 Pro\",\r\n            \"quantity\": 2,\r\n            \"unit_price\": 1200\r\n        },\r\n        {\r\n            \"product_name\": \"AirPods Pro\",\r\n            \"quantity\": 1,\r\n            \"unit_price\": 300\r\n        }\r\n    ]\r\n}"
+                },
+                "url": {
+                  "raw": "{{local}}orders/3/payments?per_page=10",
+                  "host": [
+                    "{{local}}orders"
+                  ],
+                  "path": [
+                    "3",
+                    "payments"
+                  ],
+                  "query": [
+                    {
+                      "key": "per_page",
+                      "value": "10"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Host",
+                  "value": "127.0.0.1:8000"
+                },
+                {
+                  "key": "Connection",
+                  "value": "close"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.2.12"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Date",
+                  "value": "Mon, 29 Jun 2026 13:39:09 GMT"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Encoding",
+                  "value": "gzip"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept-Encoding"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Payment retrieved successfully.\",\n    \"data\": [\n        {\n            \"payment_id\": 5,\n            \"order\": {\n                \"id\": 3,\n                \"status\": \"confirmed\",\n                \"total\": \"2700.00\"\n            },\n            \"payment_method\": \"paypal\",\n            \"status\": \"successful\",\n            \"amount\": \"2700.00\",\n            \"transaction_id\": \"f0f2e206-3ff4-493e-b5bf-560839c0238f\",\n            \"gateway_response\": {\n                \"gateway\": \"paypal\",\n                \"message\": \"Paypal payment processed successfully.\"\n            },\n            \"paid_at\": \"2026-06-29T13:29:57.000000Z\",\n            \"created_at\": \"2026-06-29T13:29:57.000000Z\"\n        },\n        {\n            \"payment_id\": 4,\n            \"order\": {\n                \"id\": 3,\n                \"status\": \"confirmed\",\n                \"total\": \"2700.00\"\n            },\n            \"payment_method\": \"credit_card\",\n            \"status\": \"successful\",\n            \"amount\": \"2700.00\",\n            \"transaction_id\": \"2e7d4484-eaa4-4db9-813f-ed551cb25a73\",\n            \"gateway_response\": {\n                \"gateway\": \"credit_card\",\n                \"message\": \"Payment processed successfully.\"\n            },\n            \"paid_at\": \"2026-06-29T13:24:22.000000Z\",\n            \"created_at\": \"2026-06-29T13:24:22.000000Z\"\n        },\n        {\n            \"payment_id\": 3,\n            \"order\": {\n                \"id\": 3,\n                \"status\": \"confirmed\",\n                \"total\": \"2700.00\"\n            },\n            \"payment_method\": \"credit_card\",\n            \"status\": \"successful\",\n            \"amount\": \"2700.00\",\n            \"transaction_id\": \"6255c63f-ffad-44e7-a9be-63c8d6c9ecc2\",\n            \"gateway_response\": {\n                \"gateway\": \"credit_card\",\n                \"message\": \"Payment processed successfully.\"\n            },\n            \"paid_at\": \"2026-06-29T11:58:31.000000Z\",\n            \"created_at\": \"2026-06-29T11:58:31.000000Z\"\n        },\n        {\n            \"payment_id\": 2,\n            \"order\": {\n                \"id\": 3,\n                \"status\": \"confirmed\",\n                \"total\": \"2700.00\"\n            },\n            \"payment_method\": \"paypal\",\n            \"status\": \"successful\",\n            \"amount\": \"2700.00\",\n            \"transaction_id\": \"6b10c0d4-dba4-4a9c-9577-43e9152bdd05\",\n            \"gateway_response\": {\n                \"gateway\": \"paypal\",\n                \"message\": \"Paypal payment processed successfully.\"\n            },\n            \"paid_at\": \"2026-06-29T11:55:01.000000Z\",\n            \"created_at\": \"2026-06-29T11:55:01.000000Z\"\n        },\n        {\n            \"payment_id\": 1,\n            \"order\": {\n                \"id\": 3,\n                \"status\": \"confirmed\",\n                \"total\": \"2700.00\"\n            },\n            \"payment_method\": \"credit_card\",\n            \"status\": \"successful\",\n            \"amount\": \"2700.00\",\n            \"transaction_id\": \"9eeb17c6-3ed3-460c-a50b-b8000e6477b6\",\n            \"gateway_response\": {\n                \"gateway\": \"credit_card\",\n                \"message\": \"Payment processed successfully.\"\n            },\n            \"paid_at\": \"2026-06-29T11:49:53.000000Z\",\n            \"created_at\": \"2026-06-29T11:49:53.000000Z\"\n        }\n    ],\n    \"meta\": {\n        \"current_page\": 1,\n        \"last_page\": 1,\n        \"per_page\": 10,\n        \"total\": 5\n    },\n    \"links\": {\n        \"first\": \"http://127.0.0.1:8000/api/orders/3/payments?page=1\",\n        \"last\": \"http://127.0.0.1:8000/api/orders/3/payments?page=1\",\n        \"prev\": null,\n        \"next\": null\n    }\n}"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vMTI3LjAuMC4xOjgwMDAvYXBpL2F1dGgvbG9naW4iLCJpYXQiOjE3ODI3NDgxNjAsImV4cCI6MTc4Mjc1MTc2MCwibmJmIjoxNzgyNzQ4MTYwLCJqdGkiOiJFQ1RVVGQ1WGg4SHFjb2FVIiwic3ViIjoiMSIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.Rn55bD2CnOd1bFovw4aOiPM-1IiALrqEbCDnpkStHTg",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ]
+}
