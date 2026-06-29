@@ -1,8 +1,34 @@
 # Order & Payment Management API
 
-A Laravel-based RESTful API for managing orders and payments, built with clean code principles, PSR-12 standards, and the Strategy Pattern for extensible payment gateway integration.
-
+A production-ready RESTful API built with Laravel 12, following Clean Architecture, SOLID principles, and modern backend development practices. The project provides JWT authentication, order management, and an extensible payment processing system using the Strategy Pattern.
 ---
+
+
+## Features
+
+- JWT Authentication
+- Order Management (CRUD)
+- Payment Processing
+- Strategy Pattern for Payment Gateways
+- Factory Pattern
+- Repository Pattern
+- DTO-based Architecture
+- Action Layer (Use Case Pattern)
+- Custom API Response Wrapper
+- Custom Exception Handling
+- Feature & Unit Testing
+- PSR-12 Coding Standards
+
+
+## Tech Stack
+
+- Laravel 12
+- PHP 8.2+
+- MySQL
+- JWT Authentication
+- PHPUnit
+- Laravel Pint
+
 
 ## Table of Contents
 
@@ -24,10 +50,11 @@ A Laravel-based RESTful API for managing orders and payments, built with clean c
 - PHP >= 8.2
 - Composer
 - MySQL >= 8.0
-- Laravel >= 11.x
-
+  Laravel 12
+    Tests Passing
 ---
 
+ 
 ## Setup Instructions
 
 ### 1. Clone the Repository
@@ -85,6 +112,31 @@ The API will be available at `http://127.0.0.1:8000/api`
 
 ---
 
+ 
+## Design Patterns
+
+This project applies several design patterns to keep the codebase maintainable and extensible.
+
+- Strategy Pattern (Payment Gateways)
+- Factory Pattern (PaymentFactory)
+- Repository Pattern
+- DTO Pattern
+- Action Pattern (Use Case Layer)
+
+
+## Architecture Highlights
+
+- Clean Architecture
+- SOLID Principles
+- DTO Layer
+- Repository Layer
+- Service Layer
+- Strategy Pattern
+- Factory Pattern
+- Resource Classes
+- Custom Exceptions
+- API Response Wrapper
+
 ## Project Architecture
 
 The project follows a clean, layered architecture to separate concerns and keep each layer focused on a single responsibility:
@@ -104,6 +156,7 @@ Service           ← business logic & transactions
      ↓
 Repository        ← database queries
 ```
+
 
 ### Directory Structure
 
@@ -140,7 +193,7 @@ app/
 
 ## Authentication
 
-This API uses **JWT (JSON Web Tokens)** for authentication via `tymon/jwt-auth`.
+This API uses **JWT (JSON Web Tokens)** for authentication via `php-open-source-saver/jwt-auth"`.
 
 ### Endpoints
 
@@ -370,3 +423,7 @@ php artisan test --coverage
 - All monetary values are stored and returned as floats.
 - JWT token expiry and refresh settings can be configured in `config/jwt.php`.
 - Postman collection is available at `/docs/postman/postman_collection.json`.
+
+## License
+
+This project is intended for technical assessment purposes only.
